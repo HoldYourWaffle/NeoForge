@@ -1,4 +1,6 @@
-src
+src/client
+src/main/java/com/mojang
+src/main/java/net/minecraft
 build
 .gradle
 run

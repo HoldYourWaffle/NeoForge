@@ -9,7 +9,8 @@ tests/.eclipse
 /eclipse/
 
 #idea
-/.idea
+/.idea/*
+!/.idea/scopes
 /*/out
 /classes
 *.iml
